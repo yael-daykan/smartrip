@@ -1,6 +1,11 @@
 .App {
   text-align: center;
 }
+.pageContent {
+  margin-top: 500px; 
+  padding: 1rem;
+  box-sizing: border-box;
+}
 
 .App-logo {
   height: 40vmin;
@@ -35,4 +40,6 @@
   to {
     transform: rotate(360deg);
   }
+
 }
+

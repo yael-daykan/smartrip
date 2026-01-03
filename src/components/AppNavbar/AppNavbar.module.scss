@@ -1,0 +1,85 @@
+.navbar {
+  background-color: rgba(0, 0, 0, 0.85);
+  padding: 0.5rem 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1000;
+ }
+
+.navContent {
+ 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+  flex-wrap: nowrap;
+  gap: 1rem;
+ }
+
+.leftNav,
+.rightNav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+ }
+
+.brand {
+  font-weight: bold;
+  font-size: 1.6rem;
+  color: white !important;
+}
+
+  .leftNav {
+    justify-self: start;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: nowrap;
+  }
+
+
+
+.navLink {
+  color: white !important;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.navLink:hover {
+  color: #ffd700 !important;
+}
+
+.icon {
+  font-size: 1.2rem;
+}
+
+.searchForm {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.searchGroup {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.searchInput {
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.5rem;
+  border: none;
+  min-width: 130px;
+}
+
+.categorySelect {
+  border-radius: 0.5rem;
+  padding: 0.3rem;
+  min-width: 120px;
+}

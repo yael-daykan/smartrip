@@ -1,0 +1,121 @@
+.AddTrip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background-color: #f3f4f6; /* צבע רקע בהיר */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+  direction: rtl; /* כיוון מימין לשמאל */
+  text-align: right; /* כיוון כיתוב מימין לשמאל */
+  position: relative;
+    margin-top: 60px;
+
+
+  
+
+  h2 {
+    font-size: 26px;
+    font-weight: bold;
+    color: #2d3b45; /* צבע כהה יותר לכותרת */
+    margin-bottom: 2rem;
+  }
+
+  form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+
+    div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    label {
+      font-size: 14px;
+      color: #3a4a56; /* צבע כהה, נעים לקריאה */
+      font-weight: 500;
+    }
+
+    input, textarea, select {
+      padding: 0.8rem;
+      font-size: 14px;
+      border: 1px solid #d1d5db; /* צבע גבול בהיר */
+      border-radius: 4px;
+      outline: none;
+      transition: border-color 0.3s;
+      background-color: white; /* רקע לבן לשדות */
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #6c63ff; /* צבע גבול כחול יותר בולט */
+      box-shadow: 0 0 5px rgba(108, 99, 255, 0.5); /* צללית עדינה */
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    select {
+      cursor: pointer;
+    }
+
+    .error {
+      color: #ff4d4d; /* צבע אדום לשגיאות */
+      font-size: 12px;
+      margin-top: 0.5rem;
+    }
+
+    button {
+      padding: 0.8rem 1.2rem;
+      background-color: #6c63ff; /* צבע רקע כפתור כחול */
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: #5a53e4; /* כהה יותר כשמעבירים מעל */
+      }
+
+      &:active {
+        background-color: #4b47c4; /* כהה עוד יותר בלחיצה */
+      }
+
+      &:disabled {
+        background-color: #ccc;
+        cursor: not-allowed;
+      }
+    }
+  }
+
+  .upload-field {
+    position: relative;
+
+    input[type="file"] {
+      padding: 1rem;
+      border: 1px solid #d1d5db;
+      background-color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    input[type="file"]:hover {
+      border-color: #6c63ff; /* צבע גבול כשמעבירים מעל */
+    }
+  }
+
+  .error-message {
+    color: #ff4d4d; /* צבע אדום לשגיאות */
+    font-size: 12px;
+    margin-top: 0.5rem;
+  }
+}

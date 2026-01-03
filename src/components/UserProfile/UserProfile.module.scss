@@ -1,0 +1,130 @@
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profileContainer {
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: linear-gradient(to bottom, #e9f5ee, #d0ece0);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  direction: rtl;
+margin-top: 60px;
+  position: relative;
+  overflow: hidden;
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+}
+
+.card {
+  background: linear-gradient(to bottom right, #ffffff, #f3fdf7);
+  padding: 2rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  max-width: 420px;
+  width: 100%;
+  animation: fadeSlideIn 0.8s ease forwards;
+  opacity: 0;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 5px;
+    width: 100%;
+    background: linear-gradient(to left, #4caf50, #81c784);
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+  }
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 2rem;
+  color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.profileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.initials {
+  font-size: 2.5rem;
+}
+
+
+.title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #2e7d32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+
+ 
+}
+
+.detail {
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  transition: background 0.3s ease, transform 0.2s ease;
+
+  strong {
+    color: #388e3c;
+    min-width: 100px;
+    display: inline-block;
+  }
+
+  &:hover {
+    background: #f1f8e9;
+    transform: scale(1.02);
+    cursor: default;
+  }
+}
+
+.icon {
+  color: #66bb6a;
+  transition: transform 0.3s ease;
+}
+
+.detail:hover .icon {
+  transform: rotate(-5deg) scale(1.2);
+}
+
+.notLogged {
+  text-align: center;
+  margin-top: 4rem;
+  font-size: 1.2rem;
+  color: #c62828;
+}
